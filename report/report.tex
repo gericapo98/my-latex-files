@@ -1,0 +1,83 @@
+% =============================================================
+% Multi-chapter report / lab report template
+% Compile with: pdflatex report.tex  (run twice for ToC/refs)
+% =============================================================
+\documentclass[11pt,a4paper]{report}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\onehalfspacing
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyfoot[C]{\thepage}
+
+\title{Report Title}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+% ---- Title page ----
+\begin{titlepage}
+    \centering
+    \vspace*{3cm}
+    {\Huge\bfseries Report Title\par}
+    \vspace{1cm}
+    {\Large A Subtitle or Course Name\par}
+    \vspace{2cm}
+    {\large Your Name\par}
+    {\large Institution / Course\par}
+    \vfill
+    {\large \today\par}
+\end{titlepage}
+
+\tableofcontents
+\listoffigures
+\listoftables
+\clearpage
+
+\chapter{Introduction}
+\label{ch:intro}
+Background and objectives.
+
+\chapter{Methodology}
+Describe the approach.
+\begin{figure}[H]
+    \centering
+    % \includegraphics[width=0.6\textwidth]{figure.png}
+    \rule{0.6\textwidth}{0.3\textwidth}   % placeholder box
+    \caption{An example figure.}
+    \label{fig:example}
+\end{figure}
+
+\chapter{Results and Discussion}
+Present and interpret results.
+
+\chapter{Conclusion}
+Summarize and propose future work.
+
+% ---- Bibliography (uncomment to use) ----
+% \bibliographystyle{plain}
+% \bibliography{references}
+
+\appendix
+\chapter{Supplementary Material}
+Extra details, derivations, or code.
+
+\end{document}

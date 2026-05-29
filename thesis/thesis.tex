@@ -1,0 +1,89 @@
+% =============================================================
+% Thesis / dissertation template (book class, chapters in files)
+% Compile with: pdflatex thesis.tex  (run twice; bibtex if needed)
+% =============================================================
+\documentclass[12pt,a4paper,oneside]{book}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[margin=1.2in]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\onehalfspacing
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[RE]{\leftmark}
+\fancyhead[LO]{\rightmark}
+
+\begin{document}
+
+% ---- Title page ----
+\frontmatter
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+    {\Huge\bfseries Thesis Title\par}
+    \vspace{1.5cm}
+    {\Large A thesis submitted in partial fulfillment\\
+     of the requirements for the degree of\\
+     Doctor / Master of \dots\par}
+    \vspace{2cm}
+    {\Large Your Name\par}
+    \vspace{1cm}
+    {\large Department, University\par}
+    \vfill
+    {\large \today\par}
+\end{titlepage}
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+Your abstract here.
+
+\chapter*{Acknowledgements}
+\addcontentsline{toc}{chapter}{Acknowledgements}
+Thank the people who helped.
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+% ---- Main body ----
+\mainmatter
+
+\chapter{Introduction}
+\label{ch:intro}
+Motivation, research questions, and contributions.
+% \input{chapters/introduction}
+
+\chapter{Background}
+Related work and preliminaries.
+
+\chapter{Contribution}
+Your main work.
+
+\chapter{Conclusion}
+Summary and future directions.
+
+% ---- Back matter ----
+\backmatter
+\bibliographystyle{plain}
+% \bibliography{references}
+
+\appendix
+\chapter{Appendix}
+Supplementary material.
+
+\end{document}

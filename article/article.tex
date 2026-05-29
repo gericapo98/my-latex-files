@@ -1,0 +1,79 @@
+% =============================================================
+% General-purpose article template
+% Compile with: pdflatex article.tex
+% =============================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---- Encoding & fonts ----
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% ---- Language & layout ----
+\usepackage[english]{babel}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}          % better justification
+\usepackage{setspace}           % \onehalfspacing, \doublespacing
+
+% ---- Math ----
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+
+% ---- Graphics & tables ----
+\usepackage{graphicx}
+\usepackage{booktabs}           % \toprule \midrule \bottomrule
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+
+% ---- Misc ----
+\usepackage{xcolor}
+\usepackage{enumitem}           % customizable lists
+\usepackage[hidelinks]{hyperref}
+
+\title{Your Title Here}
+\author{Your Name\\\small your.email@example.com}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A short summary of the document goes here.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+Write your introduction here. Reference sections like
+Section~\ref{sec:intro}.
+
+\section{Method}
+An inline equation $E = mc^2$, and a displayed one:
+\begin{equation}
+    \int_{-\infty}^{\infty} e^{-x^2}\,dx = \sqrt{\pi}.
+\end{equation}
+
+\section{Results}
+\begin{table}[H]
+    \centering
+    \begin{tabular}{lcc}
+        \toprule
+        Item & Value A & Value B \\
+        \midrule
+        First  & 1 & 2 \\
+        Second & 3 & 4 \\
+        \bottomrule
+    \end{tabular}
+    \caption{An example table.}
+    \label{tab:example}
+\end{table}
+
+\section{Conclusion}
+Summarize your findings.
+
+% ---- Bibliography (uncomment to use) ----
+% \bibliographystyle{plain}
+% \bibliography{references}
+
+\end{document}

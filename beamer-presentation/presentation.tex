@@ -1,0 +1,93 @@
+% =============================================================
+% Beamer presentation template
+% Compile with: pdflatex presentation.tex
+% =============================================================
+\documentclass[aspectratio=169]{beamer}   % 16:9 widescreen
+
+\usetheme{Madrid}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}   % hide nav buttons
+\setbeamertemplate{caption}[numbered]
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+\title[Short Title]{Your Presentation Title}
+\subtitle{An Optional Subtitle}
+\author[Your Name]{Your Name}
+\institute[Inst.]{Your Institution}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+    \tableofcontents
+\end{frame}
+
+\section{Introduction}
+
+\begin{frame}{Motivation}
+    \begin{itemize}
+        \item First point.
+        \item Second point.
+        \item<2-> This appears on the second click (overlay).
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Two Columns}
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            \textbf{Left side}
+            \begin{itemize}
+                \item Idea one
+                \item Idea two
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \textbf{Right side}
+            \[
+                e^{i\pi} + 1 = 0
+            \]
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\section{Results}
+
+\begin{frame}{A Block and a Table}
+    \begin{block}{Key Result}
+        State your main finding here.
+    \end{block}
+    \vspace{1em}
+    \begin{center}
+    \begin{tabular}{lcc}
+        \toprule
+        Method & A & B \\
+        \midrule
+        Baseline & 0.80 & 0.71 \\
+        Ours     & \textbf{0.92} & \textbf{0.88} \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+\end{frame}
+
+\section{Conclusion}
+
+\begin{frame}{Summary}
+    \begin{itemize}
+        \item Recap the main points.
+        \item Outline next steps.
+    \end{itemize}
+    \vfill
+    \centering\Large Thank you! \\ \normalsize Questions?
+\end{frame}
+
+\end{document}

@@ -1,0 +1,80 @@
+% =============================================================
+% Homework / problem-set template
+% Compile with: pdflatex homework.tex
+% =============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% ---- Header / footer ----
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Your Name}
+\chead{Course 101 --- Homework 1}
+\rhead{\today}
+\cfoot{\thepage}
+
+% ---- Problem environment ----
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+    \refstepcounter{problem}%
+    \medskip\noindent\textbf{Problem \theproblem.}\ #1\par\smallskip
+}{\medskip}
+
+\newcommand{\solution}{\medskip\noindent\textbf{Solution.}\ }
+
+% ---- Common math shortcuts ----
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
+
+\begin{document}
+
+\begin{center}
+    {\Large\bfseries Course 101 --- Homework 1}\\[4pt]
+    Your Name \quad\textbar\quad Student ID \quad\textbar\quad \today
+\end{center}
+\vspace{1em}
+
+\begin{problem}
+State the first problem here.
+\end{problem}
+\solution
+Write your answer. Inline math $a^2 + b^2 = c^2$ and display math:
+\[
+    \sum_{k=1}^{n} k = \frac{n(n+1)}{2}.
+\]
+
+\begin{problem}
+A multi-part problem:
+\begin{enumerate}[label=(\alph*)]
+    \item First part.
+    \item Second part.
+\end{enumerate}
+\end{problem}
+\solution
+\begin{enumerate}[label=(\alph*)]
+    \item Answer to (a).
+    \item Answer to (b).
+\end{enumerate}
+
+\begin{problem}
+A proof-based problem.
+\end{problem}
+\begin{proof}
+Your proof here. \qedhere
+\end{proof}
+
+\end{document}

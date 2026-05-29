@@ -1,0 +1,97 @@
+% =============================================================
+% Two-column academic paper template (conference/journal style)
+% Compile with: pdflatex paper.tex  (then bibtex if using .bib)
+% =============================================================
+\documentclass[10pt,twocolumn,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{microtype}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+
+\title{\bf Paper Title: A Concise and Descriptive Heading}
+\author{
+    First Author\thanks{Department, University, \texttt{first@example.com}}
+    \and
+    Second Author\thanks{Department, University, \texttt{second@example.com}}
+}
+\date{\today}
+
+\begin{document}
+
+\twocolumn[
+    \begin{@twocolumnfalse}
+        \maketitle
+        \begin{abstract}
+            \noindent
+            This template provides a two-column layout suitable for many
+            conference and journal submissions. Replace this abstract with a
+            150--250 word summary of motivation, approach, and key results.
+        \end{abstract}
+        \vspace{1em}
+    \end{@twocolumnfalse}
+]
+
+\section{Introduction}
+\label{sec:intro}
+State the problem, motivation, and contributions. Cite related work
+like~\cite{example2024}.
+
+\section{Related Work}
+Discuss prior approaches.
+
+\section{Method}
+\begin{equation}
+    \mathcal{L}(\theta) = \frac{1}{N}\sum_{i=1}^{N} \ell\big(f_\theta(x_i), y_i\big).
+\end{equation}
+
+\begin{algorithm}
+\caption{Example procedure}
+\label{alg:example}
+\begin{algorithmic}[1]
+\State Initialize parameters $\theta$
+\For{$t = 1$ to $T$}
+    \State Sample a minibatch
+    \State $\theta \gets \theta - \eta \nabla_\theta \mathcal{L}$
+\EndFor
+\State \Return $\theta$
+\end{algorithmic}
+\end{algorithm}
+
+\section{Experiments}
+\begin{table}[t]
+    \centering
+    \begin{tabular}{lcc}
+        \toprule
+        Method & Metric A & Metric B \\
+        \midrule
+        Baseline & 0.80 & 0.71 \\
+        Ours     & \textbf{0.92} & \textbf{0.88} \\
+        \bottomrule
+    \end{tabular}
+    \caption{Comparison against baseline.}
+    \label{tab:results}
+\end{table}
+
+\section{Conclusion}
+Summarize and outline future work.
+
+% ---- Bibliography ----
+\bibliographystyle{IEEEtran}   % or plain / abbrv / unsrt
+\bibliography{references}
+
+\end{document}

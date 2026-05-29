@@ -1,0 +1,75 @@
+% =============================================================
+% Clean one-page CV / résumé template (no external class needed)
+% Compile with: pdflatex cv.tex
+% =============================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{fontawesome5}        % icons (optional; remove if unavailable)
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{2C3E50}
+
+% ---- Section style: small caps heading with a rule ----
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{12pt}{6pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt}
+\pagestyle{empty}
+
+% ---- Helper for an entry: title, right-aligned date, subtitle ----
+\newcommand{\entry}[4]{%
+    \noindent\textbf{#1}\hfill{#2}\\[-1pt]
+    \textit{#3}\\[2pt]
+    #4\par\vspace{6pt}
+}
+
+\begin{document}
+
+% ---- Header ----
+\begin{center}
+    {\Huge\bfseries\color{accent} Your Name}\\[6pt]
+    \small
+    \faPhone\ +1 234 567 890 \quad
+    \faEnvelope\ \href{mailto:you@example.com}{you@example.com} \quad
+    \faGithub\ \href{https://github.com/username}{github.com/username} \quad
+    \faLinkedin\ \href{https://linkedin.com/in/username}{linkedin.com/in/username}
+\end{center}
+
+\section{Summary}
+A concise two-line professional summary describing who you are and what
+you are looking for.
+
+\section{Experience}
+\entry{Job Title --- Company}{Jan 2022 -- Present}{City, Country}{%
+    \begin{itemize}
+        \item Achievement with a quantified result (e.g.\ improved X by 30\%).
+        \item Responsibility or project you led.
+    \end{itemize}}
+
+\entry{Previous Title --- Company}{2019 -- 2021}{City, Country}{%
+    \begin{itemize}
+        \item Key contribution.
+    \end{itemize}}
+
+\section{Education}
+\entry{B.Sc.\ in Computer Science}{2015 -- 2019}{University Name}{%
+    Relevant coursework, honors, GPA.}
+
+\section{Skills}
+\noindent
+\textbf{Languages:} Python, C++, JavaScript \\
+\textbf{Tools:} Git, Docker, \LaTeX{} \\
+\textbf{Other:} Public speaking, project management
+
+\section{Projects}
+\entry{Project Name}{2023}{\href{https://example.com}{example.com}}{%
+    One-line description of what it does and your role.}
+
+\end{document}
